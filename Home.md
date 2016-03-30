@@ -1,3 +1,3 @@
 # Wordclock
 
-* Material list
+* [Matériel](https://github.com/fablabs-ch/wordclock/wiki/Mat%C3%A9riel)
