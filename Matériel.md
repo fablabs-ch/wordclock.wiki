@@ -1,6 +1,9 @@
 # Outils
  * Fer à souder
+ * Etain
  * Pince coupante
+ * Pince à dénuder
+ * Gaine thermo-rétractable
 
 # Electronique
  * 1x Bande LED (144 LED / 60LEDS/m)
