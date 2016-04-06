@@ -15,6 +15,6 @@
  * 1x Connecteur femelle d'alimentation 
  * 1x Rotary encoder
 
-Optionnel
+**Optionnel**
  * 1x ESP8266
  * 1x Photo résistance
