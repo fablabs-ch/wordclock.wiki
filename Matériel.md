@@ -3,14 +3,18 @@
  * Pince coupante
 
 # Electronique
- * 1x LED Strip (144 LED / 60LEDS/m)
+ * 1x Bande LED (144 LED / 60LEDS/m)
  * 1x Real time clock DS3231
  * 1x Arduino nano
  * 1x Resettable fuse 30V 3A
- * 1x Power supply 5V
- * 1x 1mF capacitor
- * 1x 500 ohm resistor
+ * 1x Alimention 5V
+ * 1x Condensateur 1mF
+ * 1x Résistance 500 ohm
  * 1x PCB
  * 1x Simple cable
- * 1x Power connector
+ * 1x Connecteur femelle d'alimentation 
  * 1x Rotary encoder
+
+Optionnel
+ * 1x ESP8266
+ * 1x Photo résistance
