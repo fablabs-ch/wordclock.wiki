@@ -3,8 +3,11 @@
  * Pince coupante
 
 # Electronique
+
 {|
-! Qty ! Description ! Link
+!Qty 
+!Description 
+!Link
 |- 
 |1||LED Strip (144 LED / 60LEDS/m)||http://www.ebay.com/itm/WS2812B-5050-RGB-LED-Strip-5M-150-300-Leds-144-60LED-M-Individual-Addressable-5V-/231105154168?var=&hash=item35cef0cc78
 |-					
