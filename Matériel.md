@@ -17,4 +17,7 @@
 
 **Optionnel**
  * 1x ESP8266
+ * 1x Régulateur de tension LM7803
+ * 2x Condensateurs 10uF
+ * 1x Résistance 
  * 1x Photo résistance
