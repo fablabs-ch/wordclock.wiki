@@ -3,6 +3,6 @@
 ## Toolbox
 * [Matériel](https://github.com/fablabs-ch/wordclock/wiki/Mat%C3%A9riel)
 * [Schéma et PCB](https://github.com/fablabs-ch/wordclock/wiki/schematics)
-* [Plans]((https://github.com/fablabs-ch/wordclock/wiki/plans)
+* [Plans](https://github.com/fablabs-ch/wordclock/wiki/plans)
 
 ## Instructions
