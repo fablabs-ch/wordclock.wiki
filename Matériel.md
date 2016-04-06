@@ -4,6 +4,7 @@
  * Pince coupante
  * Petite pince plate
  * Pince à dénuder
+ * Cutter
  * Gaine thermo-rétractable
 
 # Electronique
