@@ -2,6 +2,7 @@
  * Fer à souder
  * Etain
  * Pince coupante
+ * Petite pince plate
  * Pince à dénuder
  * Gaine thermo-rétractable
 
