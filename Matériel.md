@@ -11,7 +11,7 @@
  * 1x Condensateur 1mF
  * 1x Résistance 500 ohm
  * 1x PCB
- * 1x Simple cable
+ * 50 cm Cable section 1mm2
  * 1x Connecteur femelle d'alimentation 
  * 1x Rotary encoder
 
