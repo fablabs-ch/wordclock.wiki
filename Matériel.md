@@ -12,7 +12,7 @@
  * 1x Real time clock DS3231
  * 1x Arduino nano
  * 1x Resettable fuse 30V 3A
- * 1x Alimention 5V
+ * 1x Alimention 5V (3-4 Amp)
  * 1x Condensateur 1mF
  * 1x Résistance 500 ohm
  * 1x PCB
