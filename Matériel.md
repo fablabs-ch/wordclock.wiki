@@ -18,7 +18,7 @@
  * 1x PCB
  * 50 cm Cable section 1mm2
  * 1x Connecteur femelle d'alimentation 
- * 1x Rotary encoder
+ * 1x Rotary encoder avec push button
 
 **Optionnel**
  * 1x ESP8266
