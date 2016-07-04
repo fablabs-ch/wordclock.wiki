@@ -12,17 +12,29 @@
  * 1x Real time clock DS3231
  * 1x Arduino nano
  * 1x Resettable fuse 30V 3A
- * 1x Alimention 5V (3-4 Amp)
- * 1x Condensateur 1mF
- * 1x Résistance 500 ohm
+ * 1x Power supply 5V (3-4 Amp)
+ * 1x Capacitor 1mF
+ * 1x Resistor 500 ohm
  * 1x PCB
  * 50 cm Cable section 1mm2
  * 1x Connecteur femelle d'alimentation 
- * 1x Rotary encoder avec push button
+ * 1x Rotary encoder with push button
 
-**Optionnel**
- * 1x ESP8266
- * 1x Régulateur de tension LM7803
- * 2x Condensateurs 10uF
- * 1x Résistance 
+**Optionnal**
+-- Sensor part --
+ * 1x Photoresistor
+ * 1x Resistor 10k
+
+-- I2C part --
+ *2x Resistor 4k7
+
+-- Wifi part --
+ * 1x ESP8266-01 
+ * 1x Voltage regulator 3V3
+ * 1x MOS FET BS170
+ * 1x Capacitor 10uF
+ * 1x Capacitor 47uF
+ * 2x Resistor 10k 
+ * 1x Resistor 4k7
  * 1x Photo résistance
+ * 1x Pinheader male 3x2
