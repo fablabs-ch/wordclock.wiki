@@ -26,7 +26,7 @@
  * 1x Resistor 10k
 
 -- I2C part --
- *2x Resistor 4k7
+ * 2x Resistor 4k7
 
 -- Wifi part --
  * 1x ESP8266-01 
