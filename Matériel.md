@@ -20,7 +20,7 @@
  * 1x Connecteur femelle d'alimentation 
  * 1x Rotary encoder with push button
 
-**Optionnal**
+## Optionnal
 ### Sensor part
  * 1x Photoresistor
  * 1x Resistor 10k
