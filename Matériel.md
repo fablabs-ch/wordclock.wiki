@@ -1,5 +1,5 @@
-# Outils
- * Fer à souder
+# Tools
+ * Soldering station
  * Etain
  * Pince coupante
  * Petite pince plate
@@ -7,8 +7,8 @@
  * Cutter
  * Gaine thermo-rétractable
 
-# Electronique
- * 1x Bande LED (144 LED / 60LEDS/m)
+# Electronic components
+ * 1x RGB LED stripe (144 LED / 60LEDS/m)
  * 1x Real time clock DS3231
  * 1x Arduino nano
  * 1x Resettable fuse 30V 3A
@@ -21,14 +21,14 @@
  * 1x Rotary encoder with push button
 
 **Optionnal**
--- Sensor part --
+### Sensor part
  * 1x Photoresistor
  * 1x Resistor 10k
 
--- I2C part --
+### I2C part
  * 2x Resistor 4k7
 
--- Wifi part --
+### Wifi part
  * 1x ESP8266-01 
  * 1x Voltage regulator 3V3
  * 1x MOS FET BS170
