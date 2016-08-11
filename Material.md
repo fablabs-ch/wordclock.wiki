@@ -8,7 +8,7 @@
  * Gaine thermo-rétractable
 
 # Electronic components
-![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components.jpg)
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components.jpg|100)
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components_2.jpg)
  * 1x RGB LED stripe (144 LED / 60LEDS/m)
  * 1x Real time clock DS3231
