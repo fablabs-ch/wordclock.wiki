@@ -1,0 +1,1 @@
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components_2.jpg)
