@@ -24,13 +24,16 @@
 
 ## Optionnal
 ### Sensor part
+https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/sensor.png
  * 1x Photoresistor
  * 1x Resistor 10k
 
 ### I2C part
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/I2C.png)
  * 2x Resistor 4k7
 
 ### Wifi part
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/esp.png)
  * 1x ESP8266-01 
  * 1x Voltage regulator 3V3
  * 1x MOS FET BS170
