@@ -26,7 +26,7 @@
 ### Sensor part
  * 1x Photoresistor
  * 1x Resistor 10k
-https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/sensor.png
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/sensor.png)
 
 ### I2C part
  * 2x Resistor 4k7
