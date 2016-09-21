@@ -1,11 +1,11 @@
 # Tools
  * Soldering station
  * Etain
- * Pince coupante
- * Petite pince plate
- * Pince à dénuder
+ * Cutting plier
+ * Small flat plier
+ * Stripping plier
  * Cutter
- * Gaine thermo-rétractable
+ * Heat shrink
 
 # Electronic components
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components_2.jpg)
