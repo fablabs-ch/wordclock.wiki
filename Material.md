@@ -21,6 +21,8 @@
  * 50 cm Cable section 1mm2
  * 1x Connecteur femelle d'alimentation 
  * 1x Rotary encoder with push button
+ * 8x magnet 2mm thickness and 8mm diameter
+ * 4x metal pin 6mm diameter and 32mm length (can be cut)
 
 ## Optionnal
 ### Sensor part
