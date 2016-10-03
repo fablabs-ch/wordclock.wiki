@@ -3,7 +3,7 @@ The PCB has been designed to easily connect the various components that make the
 
 To make it more "flexible", it is possible to add other components, check the **Upgrade** section to see other functionnalities.
 
-The only essential components for the "basic" function are:
+The only mandatory components to display beautiful words on your clock are:
 
 * 1x Arduino Nano
 * 1x Capacitor 1mF - 25V
