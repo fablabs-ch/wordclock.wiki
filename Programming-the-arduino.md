@@ -18,12 +18,12 @@ Use the usb cable and connect the arduino to one of your computer usb port.
 
 * Open the file *software/wordclock/wordclock.ino* with the Arduino IDE. 
 * Select the board *Arduino nano* (see screenshot below). If the board is not available, use the Board manager to download it.
-![Board selection](../../raw/master/images/wiki/arduino_ide_board_selection.png)
+![Board selection](https://github.com/fablabs-ch/wordclock/raw/master/images/wiki/arduino_ide_board_selection.png)
 
 * Select the processor ATmega328
 * Select the good COM port (sometimes the name of the board will be display next to the COM port number, if not, it's not really an issue)
 * Click on the "arrow right* icon (upload). This will compile then upload the code on your arduino board.
-![Board selection](../../raw/master/images/wiki/arduino_ide_upload_code.png)
+![Board selection](https://github.com/fablabs-ch/wordclock/raw/master/images/wiki/arduino_ide_upload_code.png)
 
 # Layout (language)
 ## Changing the layout
