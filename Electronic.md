@@ -49,11 +49,7 @@ The essential components for Wifi:
 * 1x Capacitor 47uF
 The two capacitors provide a stable wireless connection.
 
-------------------------------------
-
-Emplacement photo ESP
-
------------------------------------
+-
 
 In normal operation, the **RX/TX** pins must be bridged as below. 
 To program the ESP, remove the two jumpers and put a jumper on **SET**. Your Arduino as to be set on programmer mode.
@@ -61,11 +57,7 @@ To program the ESP, remove the two jumpers and put a jumper on **SET**. Your Ard
 
 Otherwise, mount the ESP on female pins and make a solder bridge on RX and TX. 
 
-------------------------------------
-
-Emplacement photo RX/TX
-
------------------------------------
+-
 
 ### More devices
 An I2C bus is available on the PCB, this allows you to add all the sensors or I2C devices you wish.
