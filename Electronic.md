@@ -1,4 +1,4 @@
-# PCB Description
+## PCB Description
 Ce PCB a été réalisé afin de relier facilement les différents éléments qui permettent à la Wordclock d'afficher l'heure en mots.
 
 Afin de le rendre plus "moduable", il est possible d'y ajouter d'autres éléments que vous trouverez plus bas dans cette page dans le chapitre "Upgrade"
@@ -13,10 +13,10 @@ Pour sa fonction principale, les seuls éléments essentiels sont:
 * La résistance de 500 ohms - 2W
 * Les LED
 
-# Upgrade
+## Upgrade
 Comme cité plus haut, ce PCB est modulable, plusieurs possibilités s'offrent à vous pour améliorer le comportement de votre Wordclock. Tout ceci est bien entendu optionnel.
 
-## Luminosité auto
+### Luminosité auto
 Il est possible d'ajouter une photo résistance sur l'emplacement "sensor". Après avoir activé la fonctionnalité dans le logiciel, votre horloge réglera l'intensité des LEDS automatiquement.
 
 Cette fonctionnalité est pratique pour économiser de l'énergie et éviter de faire de votre wordclock un lampadaire lorsque la pièce est éteinte.
@@ -33,7 +33,7 @@ Photo photo résistance
 
 -----------------------------------
 
-## IOT
+### IOT
 Si vous souhaitez connecter votre wordclock sur le Wifi, vous aurez la possibilité d'ajouter un ESP8266 pour gérer les communication entre votre réseau et l'Arduino.
 
 Vous pourrez par exemple récuperer l'heure d'internet, ou afficher la température, la météo, bref toutes données provenant d'un réseau extérieur.
@@ -70,7 +70,7 @@ Emplacement photo RX/TX
 
 -----------------------------------
 
-## Plus de capteurs
+### Plus de capteurs
 Un bus I2C est disponible sur le PCB, ceci vous permet d'y ajouter tous les capteurs ou périphériques I2C.
 
 Les éléments nécessaires sont:
