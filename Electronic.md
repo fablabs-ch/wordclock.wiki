@@ -1,7 +1,7 @@
 ## PCB Description
-Ce PCB a été réalisé afin de relier facilement les différents éléments qui permettent à la Wordclock d'afficher l'heure en mots.
+The PCB has been designed to easily connect the various elements that allow the word clock displays the time in words.
 
-Afin de le rendre plus "moduable", il est possible d'y ajouter d'autres éléments que vous trouverez plus bas dans cette page dans le chapitre "Upgrade"
+To make it more "flexible", it is possible to add other elements that you will find it below in this page in the "Upgrade"
 
 Pour sa fonction principale, les seuls éléments essentiels sont:
 
