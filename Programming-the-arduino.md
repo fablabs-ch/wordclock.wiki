@@ -10,12 +10,8 @@ The wordclock is powered by an arduino nano. We choose the nano because of the p
 
 You can either clone the github repository if you're familiar with git or you can simply download an [archive of the repos](https://github.com/fablabs-ch/wordclock/archive/master.zip).
 
-# Connecting the arduino
-
-Use the usb cable and connect the arduino to one of your computer usb port.
-
 # Compiling and editing the code
-
+* Connect the arduino using an USB cable.
 * Open the file *software/wordclock/wordclock.ino* with the Arduino IDE. 
 * Select the board *Arduino nano* (see screenshot below). If the board is not available, use the Board manager to download it.
 ![Board selection](https://github.com/fablabs-ch/wordclock/raw/master/images/wiki/arduino_ide_board_selection.png)
