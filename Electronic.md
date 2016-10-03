@@ -1,22 +1,22 @@
 ## PCB Description
 The PCB has been designed to easily connect the various elements that allow the word clock displays the time in words.
 
-To make it more "flexible", it is possible to add other elements that you will find it below in this page in the "Upgrade"
+To make it more "flexible", it is possible to add other elements that you will find it in **Upgrade** section
 
-Pour sa fonction principale, les seuls éléments essentiels sont:
+The only essential components for the "basic" function are:
 
-* L'arduino Nano
-* Le condensateur d'1mF - 25V
-* Le fusible ré-armable
-* Le module RTC DS3231
-* L'encodeur rotatif
-* La résistance de 500 ohms - 2W
-* Les LED
+* 1x Arduino Nano
+* 1x Capacitor 1mF - 25V
+* 1x Resettable fuse
+* 1xRTC DS3231
+* 1x Rotary encoder
+* 1x resistor 500 ohms - 2W
+* The led strip
 
 ## Upgrade
-Comme cité plus haut, ce PCB est modulable, plusieurs possibilités s'offrent à vous pour améliorer le comportement de votre Wordclock. Tout ceci est bien entendu optionnel.
+As mentioned above, this PCB is flexible. Several options are available to improve the behavior of your Wordclock. 
 
-### Luminosité auto
+### Auto Brightness
 Il est possible d'ajouter une photo résistance sur l'emplacement "sensor". Après avoir activé la fonctionnalité dans le logiciel, votre horloge réglera l'intensité des LEDS automatiquement.
 
 Cette fonctionnalité est pratique pour économiser de l'énergie et éviter de faire de votre wordclock un lampadaire lorsque la pièce est éteinte.
