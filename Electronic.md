@@ -12,6 +12,8 @@ The only essential components for the "basic" function are:
 * 1x Rotary encoder
 * 1x resistor 500 ohms - 2W
 * 144 LEDS (leds strip)
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/default_pcb.jpg)
+
 
 ## Upgrade
 As mentioned above, this PCB is flexible. Several options are available to improve the behavior of your Wordclock. 
