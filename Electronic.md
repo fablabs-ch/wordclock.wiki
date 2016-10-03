@@ -8,10 +8,12 @@ The only essential components for the "basic" function are:
 * 1x Arduino Nano
 * 1x Capacitor 1mF - 25V
 * 1x Resettable fuse
-* 1xRTC DS3231
+* 1x RTC DS3231
 * 1x Rotary encoder
 * 1x resistor 500 ohms - 2W
 * 144 LEDS (leds strip)
+* Connectors (optional)
+
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/default_pcb.jpg)
 
 
