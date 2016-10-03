@@ -8,3 +8,4 @@
 ## Instructions
 
 * [User manual](User-manual)
+* [Electronic](Electronic)
