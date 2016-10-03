@@ -65,8 +65,7 @@ An I2C bus is available on the PCB, this allows you to add all the sensors or I2
 The components to add are:
 * 2x resistors 4k7 ohms - 1/4W
 
-------------------------------------
+### Extend memory
+Your programm would be maybe to big for the Arduino memory. You have the possibility to use the ESP8266 functionnalities otherwise, if you prefere to store the datas in a hardware memory, you can add an external EEPROM here:
 
-Emplacement photo I2C
-
------------------------------------
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/mem_ext.jpg)
