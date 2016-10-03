@@ -1,4 +1,4 @@
-## PCB Description
+#PCB Description
 The PCB has been designed to easily connect the various components that make the word clock displays the time in words. :-)
 
 To make it more "flexible", it is possible to add other components, check the **Upgrade** section to see other functionnalities.
@@ -17,10 +17,10 @@ The only mandatory components to display beautiful words on your clock are:
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/default_pcb.jpg)
 
 
-## Upgrade
+# Upgrade
 As mentioned above, this PCB is flexible. Several options are available to improve the behavior of your Wordclock. 
 
-### Auto Brightness
+## Auto Brightness
 You can add a photo resistor on place "sensor". After activating the feature in the software, your clock will set the LED's brightness automatically.
 
 The components are:
@@ -30,7 +30,7 @@ Connect the components as following:
 
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/photo_resistor.jpg)
 
-### IOT
+## IOT
 If you want to connect your word clock on WiFi, you can add a ESP8266 to manage the communication between your network and the Arduino.
 
 You can for example get internet time, display temperature, weather, all datas from the world wide network.
@@ -59,13 +59,13 @@ Otherwise, mount the ESP on female pins and make a solder bridge on RX and TX.
 
 -
 
-### More devices
+## More devices
 An I2C bus is available on the PCB, this allows you to add all the sensors or I2C devices you wish.
 
 The components to add are:
 * 2x resistors 4k7 ohms - 1/4W
 
-### Extend memory
+## Extend memory
 Your programm would be maybe to big for the Arduino memory. You have the possibility to use the ESP8266 functionnalities otherwise, if you prefere to store the datas in a hardware memory, you can add an external EEPROM here:
 
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/mem_ext.jpg)
