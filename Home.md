@@ -6,3 +6,5 @@
 * [Plans](https://github.com/fablabs-ch/wordclock/wiki/plans)
 
 ## Instructions
+
+* [User manual](User-manual)
