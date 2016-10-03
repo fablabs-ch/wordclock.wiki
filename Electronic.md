@@ -1,7 +1,7 @@
 ## PCB Description
 The PCB has been designed to easily connect the various components that make the word clock displays the time in words. :-)
 
-To make it more "flexible", it is possible to add other components, check the **Upgrade** section to see other functionnalities.
+To make it more "flexible", it is possible to add other components, check the **** section to see other functionnalities.
 
 The only mandatory components to display beautiful words on your clock are:
 
