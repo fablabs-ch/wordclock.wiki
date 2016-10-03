@@ -1,7 +1,7 @@
 ## PCB Description
-The PCB has been designed to easily connect the various elements that allow the word clock displays the time in words.
+The PCB has been designed to easily connect the various components that make the word clock displays the time in words. :-)
 
-To make it more "flexible", it is possible to add other elements that you will find it in **Upgrade** section
+To make it more "flexible", it is possible to add other components, check the **Upgrade** section to see other functionnalities.
 
 The only essential components for the "basic" function are:
 
