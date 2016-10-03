@@ -28,11 +28,7 @@ The components are:
 * 1x Resistor 10k ohms - 1/4W
 Connect the components as following:
 
-------------------------------------
-
-Photo photo résistance
-
------------------------------------
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/photo_resistor.jpg)
 
 ### IOT
 If you want to connect your word clock on WiFi, you can add a ESP8266 to manage the communication between your network and the Arduino.
