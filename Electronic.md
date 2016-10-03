@@ -11,21 +11,18 @@ The only essential components for the "basic" function are:
 * 1xRTC DS3231
 * 1x Rotary encoder
 * 1x resistor 500 ohms - 2W
-* The led strip
+* 144 LEDS (leds strip)
 
 ## Upgrade
 As mentioned above, this PCB is flexible. Several options are available to improve the behavior of your Wordclock. 
 
 ### Auto Brightness
-Il est possible d'ajouter une photo résistance sur l'emplacement "sensor". Après avoir activé la fonctionnalité dans le logiciel, votre horloge réglera l'intensité des LEDS automatiquement.
+You can add a photo resistor on place "sensor". After activating the feature in the software, your clock will set the LED's brightness automatically.
 
-Cette fonctionnalité est pratique pour économiser de l'énergie et éviter de faire de votre wordclock un lampadaire lorsque la pièce est éteinte.
-
-Les éléments nécessaires sont:
-
-Une photo résistance
-Une résistance de 10k ohms - 1/4W
-Connectez la photo résistance comme ci-dessous:
+The components are:
+* 1x Photo resistor
+* 1x Resistor 10k ohms - 1/4W
+Connect the components as following:
 
 ------------------------------------
 
@@ -34,24 +31,23 @@ Photo photo résistance
 -----------------------------------
 
 ### IOT
-Si vous souhaitez connecter votre wordclock sur le Wifi, vous aurez la possibilité d'ajouter un ESP8266 pour gérer les communication entre votre réseau et l'Arduino.
+If you want to connect your word clock on WiFi, you can add a ESP8266 to manage the communication between your network and the Arduino.
 
-Vous pourrez par exemple récuperer l'heure d'internet, ou afficher la température, la météo, bref toutes données provenant d'un réseau extérieur.
+You can for example get internet time, display temperature, weather, all datas from the world wide network.
 
-Note: Si vous souhaitez récupérer l'heure internet, vous pourrez bien entendu enlever le module RTC.
+Note: If you want to get internet time, you can of course remove the RTC module.
 
-Les composants essentiels au fonctionnement Wifi sont:
-
-* L' ESP8266-01
-* Un régulateur de tention 3V3 (smd) <- Il est impératif d'alimenter l'ESP en 3.3Volts!
-* Un MOS FET BS170
-* Deux résistance de 10k ohms - 1/2W
-* Une résistance de 4k7 ohms - 1/4W
-* Des pins mâle 3x2
-* Deux cavaliers (jumpers)
-* Un condensateur de 10uF
-* Un condensateur de 47uF
-* Les deux condensateurs permettent une stabilité du réseau wifi.
+The essential components for Wifi:
+* 1x ESP8266-01
+* 1x voltage regulator 3.3 Volts (smd) <- 3.3V is mandatory for ESP. It really doesn't like 5 Volts!
+* 1x MOS FET BS170
+* 2x Resistor 10k ohms - 1/2W
+* 1x Resistor 4k7 ohms - 1/4W
+* Pin header 3x2
+* 2x Jumpers
+* 1x Capacitor 10uF
+* 1x Capacitor 47uF
+The two capacitors provide a stable wireless connection.
 
 ------------------------------------
 
@@ -59,10 +55,11 @@ Emplacement photo ESP
 
 -----------------------------------
 
+In normal operation, the **RX/TX** pins must be bridged as below. 
+To program the ESP, remove the two jumpers and put a jumper on **SET**. Your Arduino as to be set on programmer mode.
 
-En fonctionnement normal, les pins RX/TX doivent être pontée comme ci-dessous. Pour programmer l'ESP, retirez les deux cavaliers et mettez un cavalier sur SET. Votre Arduino devra être en mode Programmateur.
 
-Sinon, montez l'ESP sur des pins femelles et faites un pont de soudure sur RX et TX. Il sera peut-être plus facile de retirer l'ESP pour le programmer hors du circuit. A vous de décider. :-)
+Otherwise, mount the ESP on female pins and make a solder bridge on RX and TX. 
 
 ------------------------------------
 
@@ -70,12 +67,12 @@ Emplacement photo RX/TX
 
 -----------------------------------
 
-### Plus de capteurs
-Un bus I2C est disponible sur le PCB, ceci vous permet d'y ajouter tous les capteurs ou périphériques I2C.
+### More devices
+An I2C bus is available on the PCB, this allows you to add all the sensors or I2C devices you wish.
 
-Les éléments nécessaires sont:
+The components to add are:
+* 2x resistors 4k7 ohms - 1/4W
 
-Deux résistance 4k7 ohms - 1/4W
 ------------------------------------
 
 Emplacement photo I2C
