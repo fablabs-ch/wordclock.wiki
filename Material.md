@@ -34,7 +34,7 @@ Resistor 10k 1/4W |1
 ### I2C part
 Description | Qty 
 ----------- | -------------
-Resistor 4k7
+Resistor 4k7|2
 
 ### Wifi part
 Description | Qty 
