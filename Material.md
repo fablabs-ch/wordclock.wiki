@@ -25,9 +25,9 @@
  * 4x metal pin 6mm diameter and 32mm length (can be cut)
 
 Description | Qty | Link
------------- | ------------- | ------------- |
-Bande LED RGB WS2812B 5050 5M 150 300 Leds 144 60LED/M adressable individuellement | 1 | http://www.ebay.com/itm/WS2812B-5050-RGB-LED-Strip-5M-150-300-Leds-144-60LED-M-Individual-Addressable-5V-/231105154168?var=&hash=item35cef0cc78
-Content in the first column | Content in the second column
+------------------------------ | ------------- | ------------- |
+WS2812B 5050 RGB LED Strip 5M 150 300 Leds 144 60LED/M Individual Addressable 5V | 1 | http://www.ebay.com/itm/WS2812B-5050-RGB-LED-Strip-5M-150-300-Leds-144-60LED-M-Individual-Addressable-5V-/231105154168?var=&hash=item35cef0cc78
+Arduino Nano | 1 | http://www.ebay.com/itm/10Pcs-MINI-USB-Nano-V3-0-ATmega328P-CH340G-5V-16M-Micro-controller-board-Arduino-/131702108124?hash=item1eaa0eafdc:g:RPYAAOSwwo1XefsD |
 
 ## Optionnal
 ### Sensor part
