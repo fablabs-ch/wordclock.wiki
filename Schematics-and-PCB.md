@@ -1,6 +1,7 @@
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/empty_pcb.png)
 ## Schematic
-Download eagle file: [wordclock.sch](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/wordclock_v1_8.sch)
+* Eagle file: [wordclock.sch](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/wordclock_v1_8.sch)
+* PDF: [wordlock_schematic.pdf](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/wordclock_schematic_v1_8.pdf)
 
 ## PCB
 Download eagle file: [wordclock.brd](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/wordclock_v1_85.brd)
