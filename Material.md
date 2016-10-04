@@ -24,6 +24,8 @@
  * 8x magnet 2mm thickness and 8mm diameter
  * 4x metal pin 6mm diameter and 32mm length (can be cut)
 
+|Hello|world|
+
 ## Optionnal
 ### Sensor part
  * 1x Photoresistor
