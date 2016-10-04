@@ -12,21 +12,10 @@
 
 Description | Qty 
 ----------- | -------------
-
 [Arduino Nano](http://www.ebay.com/itm/10Pcs-MINI-USB-Nano-V3-0-ATmega328P-CH340G-5V-16M-Micro-controller-board-Arduino-/131702108124?hash=item1eaa0eafdc:g:RPYAAOSwwo1XefsD ) | 1 
 
 
-Power Supply 5v 4A | 1 | |
-|Capacitor 1mF|1|http://www.ebay.com/itm/181495265358|
-|Connecteur d'alimentation femelle|1|
-http://www.ebay.com/itm/10pcs-5-5mm-x-2-1mm-DC-Power-Supply-Jack-Socket-Female-Panel-Mount-Connector-/281491742700?hash=item418a371fec|
-|Cable section 1mm2|50cm||
-|Resettable fuse 30V 3A|1|http://www.ebay.com/itm/10-PCS-30V-3A-3-0A-PolySwitch-Resettable-Fuse-30-300-/121367170222?hash=item1c420c0cae|
-|PCB|1||
-|Photo resistor|1|http://www.ebay.com/itm/30PCS-Photo-Light-Sensitive-Resistor-Photoresistor-Optoresistor-5mm-GL5539-/261913221396?hash=item3cfb3e9914:g:sdkAAOSweW5VbnUC]|
-|Real time clock DS3231|1|Real time clock DS3231|
-|Rotary encoder with push button|1|http://www.ebay.com/itm/191673909851?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT|
-|Resistor 500 ohms 2W|1||
+
 
 
 
