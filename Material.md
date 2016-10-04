@@ -12,7 +12,7 @@ Description | Qty
 Aimant de 2mm d'épaisseur et 8mm de diamètre|8
 Goupille ferro magnétique 6mm diamètre 32mm long|4
 Bois d'épaisseur 4mm|70x40cm
-Plexiglas d'épaisseur 2mm|
+Plexiglas d'épaisseur 2mm|xxx
 
 
 # Electronic components
