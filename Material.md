@@ -7,6 +7,10 @@
  * Cutter
  * Heat shrink
 
+# Machines
+ * Lasercutter
+ * 3D Printer
+
 # Hardware parts
 Description | Qty 
 ----------- | -------------
