@@ -24,33 +24,29 @@ PCB|1
 [Rotary encoder with push button](http://www.ebay.com/itm/191673909851?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)|1
 Resistor 500 ohms 2W|1 
 
-
-
-
-
-
-
-
 ## Optionnal
-### Sensor part
- * 1x Photoresistor
- * 1x Resistor 10k
-![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/sensor.png)
+### Auto brightness
+Description | Qty 
+----------- | -------------
+Photoresistor |1
+Resistor 10k 1/4W |1
 
 ### I2C part
- * 2x Resistor 4k7
-![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/I2C.png)
-
+Description | Qty 
+----------- | -------------
+Resistor 4k7
 
 ### Wifi part
- * 1x ESP8266-01 
- * 1x Voltage regulator 3V3
- * 1x MOS FET BS170
- * 1x Capacitor 10uF
- * 1x Capacitor 47uF
- * 2x Resistor 10k 
- * 1x Resistor 4k7
- * 1x Photo résistance
- * 1x Pinheader male 3x2
-![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/esp.png)
+Description | Qty 
+----------- | -------------
+ESP8266-01|1
+Voltage regulator 3.3 Volts|1
+MOS FET BS170|1
+Resistor 10k ohms - 1/2W|1
+Resistor 4k7 ohms - 1/4W|1
+Pin header 3x2|1
+Jumpers|2
+Capacitor 10uF|1
+Capacitor 47uF |1
+
 
