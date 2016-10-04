@@ -12,10 +12,8 @@
 
 Description | Qty 
 ----------- | -------------
-
 [Arduino Nano](http://www.ebay.com/itm/10Pcs-MINI-USB-Nano-V3-0-ATmega328P-CH340G-5V-16M-Micro-controller-board-Arduino-/131702108124?hash=item1eaa0eafdc:g:RPYAAOSwwo1XefsD ) | 1 
-[Capacitor 1mF](http://www.ebay.com/itm/181495265358)|1
-Power Supply 5v 4A | 1
+
 
 
 
