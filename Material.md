@@ -6,6 +6,14 @@
  * Stripping plier
  * Cutter
  * Heat shrink
+# Hardware parts
+Description | Qty 
+----------- | -------------
+Aimant de 2mm d'épaisseur et 8mm de diamètre|8
+Goupille ferro magnétique 6mm diamètre 32mm long|4
+Bois d'épaisseur 4mm|70x40cm
+Plexiglas d'épaisseur 2mm|
+
 
 # Electronic components
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components_2.jpg)
