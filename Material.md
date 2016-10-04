@@ -24,7 +24,10 @@
  * 8x magnet 2mm thickness and 8mm diameter
  * 4x metal pin 6mm diameter and 32mm length (can be cut)
 
-|Hello|world|
+First Header | Second Header
+------------ | -------------
+Content from cell 1 | Content from cell 2
+Content in the first column | Content in the second column
 
 ## Optionnal
 ### Sensor part
