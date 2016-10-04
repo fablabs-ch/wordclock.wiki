@@ -6,6 +6,7 @@
  * Stripping plier
  * Cutter
  * Heat shrink
+
 # Hardware parts
 Description | Qty 
 ----------- | -------------
