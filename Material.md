@@ -9,10 +9,10 @@
 
 # Electronic components
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components_2.jpg)
+
 Description | Qty | Link
 ----------- | ------------- | ------------- |
-WS2812B 5050 RGB LED Strip 5M 150 300 Leds 144 60LED/M Individual Addressable 5V | 1 | 
-
+WS2812B 5050 RGB LED Strip 5M 150 300 Leds 144 60LED/M Individual Addressable 5V | 1 | |
 Arduino Nano | 1 | http://www.ebay.com/itm/10Pcs-MINI-USB-Nano-V3-0-ATmega328P-CH340G-5V-16M-Micro-controller-board-Arduino-/131702108124?hash=item1eaa0eafdc:g:RPYAAOSwwo1XefsD |
 Power Supply 5v 4A | 1 | |
 |Capacitor 1mF|1|http://www.ebay.com/itm/181495265358|
