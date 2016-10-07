@@ -52,11 +52,11 @@ _The two capacitors provide a stable wireless connection._
 
 -
 
-In normal operation, the **RX/TX** pins must be bridged as below. 
+In normal operation, the **RX/TX** pins must be bridged. 
 To program the ESP, remove the two jumpers and put a jumper on **SET**. Your Arduino as to be set on programmer mode.
 
 
-Otherwise, mount the ESP on female pins and make a solder bridge on RX and TX. 
+Otherwise, mount the ESP on female pin header and make a solder bridge on RX and TX. Then you have to programm your ESP separately. 
 
 -
 
@@ -67,6 +67,6 @@ The components to add are:
 * 2x resistors 4k7 ohms - 1/4W
 
 ## Extend memory
-Your programm would be maybe to big for the Arduino memory. You have the possibility to use the ESP8266 functionnalities otherwise, if you prefere to store the datas in a hardware memory, you can add an external EEPROM here:
+Your programm can be maybe to big for the Arduino memory. You have the possibility to add a hardware memory (I2C EEPROM), you can add it here:
 
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/mem_ext.jpg)
