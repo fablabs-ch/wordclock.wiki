@@ -32,7 +32,7 @@ Power Supply 5v 4A | 1
 [Female power connector](http://www.ebay.com/itm/10pcs-5-5mm-x-2-1mm-DC-Power-Supply-Jack-Socket-Female-Panel-Mount-Connector-/281491742700?hash=item418a371fec)|1
 Cable section 1mm2|50cm
 [Resettable fuse 30V 3A](http://www.ebay.com/itm/10-PCS-30V-3A-3-0A-PolySwitch-Resettable-Fuse-30-300-/121367170222?hash=item1c420c0cae)|1
-PCB|1
+[PCB](https://github.com/fablabs-ch/wordclock/wiki/Schematics-and-PCB)|1
 [Photo resistor](http://www.ebay.com/itm/30PCS-Photo-Light-Sensitive-Resistor-Photoresistor-Optoresistor-5mm-GL5539-/261913221396?hash=item3cfb3e9914:g:sdkAAOSweW5VbnUC)|1
 [Real time clock DS3231](http://www.ebay.com/itm/2PCS-DS3231-AT24C32-IIC-precision-Real-time-clock-module-memory-module-Arduino-/310727159819?hash=item4858c8300b)|1
 [Rotary encoder with push button](http://www.ebay.com/itm/191673909851?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)|1
