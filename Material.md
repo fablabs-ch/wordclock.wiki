@@ -17,7 +17,8 @@ Description | Qty
 Magnet thickness: 2mm - diameter: 8mm|8
 Metal bar diameter: 6mm - length: 32mm|4
 Wood thickness: 4mm|70x40cm
-Plexiglas thickness: 2mm|xxx
+Plexiglas thickness: 2mm|
+Acrylic paint|
 
 
 # Electronic components
