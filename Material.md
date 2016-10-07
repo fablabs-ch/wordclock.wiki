@@ -1,6 +1,6 @@
 # Tools
  * Soldering station
- * Etain
+ * Solder wire
  * Cutting plier
  * Small flat plier
  * Stripping plier
@@ -14,10 +14,10 @@
 # Hardware parts
 Description | Qty 
 ----------- | -------------
-Aimant de 2mm d'épaisseur et 8mm de diamètre|8
-Goupille ferro magnétique 6mm diamètre 32mm long|4
-Bois d'épaisseur 4mm|70x40cm
-Plexiglas d'épaisseur 2mm|xxx
+Magnet thickness:2mm diameter: 8mm|8
+Metal bar diameter:6mm length:32mm|4
+Wood thickness:4mm|70x40cm
+Plexiglas thickness:2mm|xxx
 
 
 # Electronic components
