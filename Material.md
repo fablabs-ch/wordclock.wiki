@@ -38,7 +38,7 @@ PCB|1
 [Rotary encoder with push button](http://www.ebay.com/itm/191673909851?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)|1
 Resistor 500 ohms 2W|1 
 
-## Optionnal
+## Optional
 ### Auto brightness
 Description | Qty 
 ----------- | -------------
