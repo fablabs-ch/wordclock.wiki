@@ -6,7 +6,7 @@
 ## PCB
 Download eagle file: [wordclock.brd](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/wordclock_v1_85.brd)
 
-## Order
+## Supplier
 It exists many suppliers to provide you cheap pcb.
 For the prototype, we ordered the pcbs from http://dirtypcbs.com/ 
 The result was pretty fine.
