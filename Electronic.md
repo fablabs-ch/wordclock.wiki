@@ -47,7 +47,8 @@ The essential components for Wifi:
 * 2x Jumpers
 * 1x Capacitor 10uF
 * 1x Capacitor 47uF
-The two capacitors provide a stable wireless connection.
+
+_The two capacitors provide a stable wireless connection._
 
 -
 
