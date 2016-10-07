@@ -29,7 +29,7 @@ Description | Qty
 [LEDS Strip 144LEDS 60/meter](http://www.ebay.com/itm/WS2812B-5050-RGB-LED-Strip-5M-150-300-Leds-144-60LED-M-Individual-Addressable-5V-/231105154168?var=&hash=item35cef0cc78)|1
 [Arduino Nano](http://www.ebay.com/itm/10Pcs-MINI-USB-Nano-V3-0-ATmega328P-CH340G-5V-16M-Micro-controller-board-Arduino-/131702108124?hash=item1eaa0eafdc:g:RPYAAOSwwo1XefsD ) | 1
 [Capacitor 1mF](http://www.ebay.com/itm/181495265358)|1
-Power Supply 5v 4A | 1
+[Power Supply 5v 4A](http://www.ebay.com/sch/i.html?_from=R40&_trksid=p2050601.m570.l1313.TR12.TRC2.A0.H0.X18650.TRS0&_nkw=DC-5V-4A&_sacat=0) | 1
 [Female power connector](http://www.ebay.com/itm/10pcs-5-5mm-x-2-1mm-DC-Power-Supply-Jack-Socket-Female-Panel-Mount-Connector-/281491742700?hash=item418a371fec)|1
 Cable section 1mm2|50cm
 [Resettable fuse 30V 3A](http://www.ebay.com/itm/10-PCS-30V-3A-3-0A-PolySwitch-Resettable-Fuse-30-300-/121367170222?hash=item1c420c0cae)|1
