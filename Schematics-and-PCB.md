@@ -8,8 +8,10 @@ Download eagle file: [wordclock.brd](https://github.com/fablabs-ch/wordclock/blo
 
 ## Order
 It exists many suppliers to provide you cheap pcb.
-For the prototype, we ordered the pcbs from http://dirtypcbs.com/ result was very fine.
-Here the details:
+For the prototype, we ordered the pcbs from http://dirtypcbs.com/ 
+The result was pretty fine.
+
+Details:
 
 Layers|Size|Color|Thickness|Coating|Stencil|
 ------|----|-----|---------|-------|-------
