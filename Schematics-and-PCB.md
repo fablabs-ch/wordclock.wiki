@@ -6,3 +6,11 @@
 ## PCB
 Download eagle file: [wordclock.brd](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/wordclock_v1_85.brd)
 
+## Order
+It exists many suppliers to provide you cheap pcb.
+For the prototype, we ordered the pcbs from http://dirtypcbs.com/ result was very fine.
+Here the details:
+
+Layers|Size|Color|Thickness|Coating|Stencil|
+------|----|-----|---------|-------|-------
+2|7x10cm|Red|1.6mm|HASL|None
