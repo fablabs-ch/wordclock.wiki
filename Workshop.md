@@ -1,4 +1,9 @@
-# Checklist
+# Things not to forget to take with
+ * Soldering iron
+ * Pulverized paper (paper for oven)
+ * 
+
+# Things to do during the workshop
  * Cut front plexi glass for painting ( a bit larger than the final size so we can cut the border and not have paint on it)
  * Paint front plexi glass (2-3 layers, with 1h waiting between them)
  * Cut/engrave front plexi
