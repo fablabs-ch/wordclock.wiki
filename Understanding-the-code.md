@@ -35,5 +35,8 @@ As previously said this is just an abstraction of a layout. It define which func
 This class contains the layout. They define which leds should be on for a given time.
 
 #Workflow
-An arduino is simple microprocessor running without operating system. This means all class have to yield the processor when their done. If a class goes into an infinite loop, the whole program will be stuck. This is why in the main arduino loop
+Like you can see in the main [arduino loop](https://github.com/fablabs-ch/wordclock/blob/master/software/wordclock/wordclock.ino#L62-L67) each class are called one by one.
+![](https://github.com/fablabs-ch/wordclock/blob/master/software/images/main_loop.png)
+
+It's important that this loop goes as fast as possible. If one class takes too much time to execute, we may miss the rotation of the button. For example to be able to see 1 rotation per second of the rotary button, the loop has to be under 50ms (and one rotation per second is not very fast).
 
