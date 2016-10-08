@@ -6,6 +6,7 @@
  * Cut the back wood part
  * Solder board
  * Solder leds layout
+ * Cut the metal bar
  * Program the arduino
  * Assemble box
  * Enjoy !
