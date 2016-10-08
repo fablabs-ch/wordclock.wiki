@@ -8,6 +8,8 @@
 ## Instructions
 
 * [User manual](User-manual)
-* [Electronic](Electronic)
+--
 * [Programming the Arduino](Programming-the-arduino)
 * [Understanding the code](Understanding-the-code)
+--
+* [Electronic](Electronic)
