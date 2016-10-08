@@ -13,11 +13,27 @@ The white arrow indicate that a class specify another. For the wordclock we use 
 ## Sensor
 This class read the light sensor.
 
+## Input
+This class read the rotary button. It keep track of the push and rotation. The information are then processed in the StateManager.
+
 ## StateManager
 This class will:
  * Keep track of the current state
  * Change state if the button is pressed
  * Take actions depending of the state when we rotate the button (for example if we are in the state _CHANGE_BRIGHTNESS_ the action will be to change the brightness)
 
-##
+## TimeManager
+This class will communicate with the external clock to keep track of the time. If we change the time, it will write it to the external clock.
+
+## Display
+This class is in charge of powering on or off the led depending on the time, state, layout and ambiant light. This is the most complicated class of this project.
+
+## AbstractLayout
+As previously said this is just an abstraction of a layout. It define which function the concrete layout must implements.
+
+## Layout (fr, de, en, ..)
+This class contains the layout. They define which leds should be on for a given time.
+
+#Workflow
+An arduino is simple microprocessor running without operating system. This means all class have to yield the processor when their done. If a class goes into an infinite loop, the whole program will be stuck. This is why in the main arduino loop
 
