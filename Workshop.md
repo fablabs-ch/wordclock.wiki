@@ -1,0 +1,11 @@
+# Checklist
+ * Cut front plexi glass for painting ( a bit larger than the final size so we can cut the border and not have paint on it)
+ * Paint front plexi glass (2-3 layers, with 1h waiting between them)
+ * Cut/engrave front plexi
+ * Cut internal wood part
+ * Cut the back wood part
+ * Solder board
+ * Solder leds layout
+ * Program the arduino
+ * Assemble box
+ * Enjoy !
