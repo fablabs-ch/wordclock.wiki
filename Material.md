@@ -18,7 +18,7 @@ Description | Qty
 Metal bar diameter: 6mm - length: 32mm|4
 Wood thickness: 4mm|70x40cm
 Plexiglas thickness: 2mm|
-Acrylic paint|
+Acrylic paint|125ml
 
 
 # Electronic components
