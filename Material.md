@@ -43,7 +43,10 @@ Cable section 1mm2|50cm
 Description | Qty 
 ----------- | -------------
 [Photo resistor](http://www.ebay.com/itm/30PCS-Photo-Light-Sensitive-Resistor-Photoresistor-Optoresistor-5mm-GL5539-/261913221396?hash=item3cfb3e9914:g:sdkAAOSweW5VbnUC)|1
-Resistor 10k 1/4W |1
+[Resistor 10k 1/4W](http://www.ebay.com/itm/291870099756?var=590874331618) |1
+
+
+
 
 ### I2C part
 Description | Qty 
