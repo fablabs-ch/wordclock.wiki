@@ -58,7 +58,7 @@ Resistor 4k7|2
 ### Wifi part
 Description | Qty 
 ----------- | -------------
-ESP8266-01|1
+[ESP8266-01](http://www.ebay.com/itm/1PCS-ESP8266-ESP-01-WIFI-Wireless-Transceiver-Send-Receive-LWIP-AP-STA-/171907296150?hash=item2806792b96:g:X1cAAOSwk5FUt8Sq)|1
 Voltage regulator 3.3 Volts|1
 MOS FET BS170|1
 Resistor 10k ohms - 1/2W|1
