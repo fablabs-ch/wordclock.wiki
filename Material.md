@@ -14,7 +14,7 @@
 # Hardware parts
 Description | Qty 
 ----------- | -------------
-Magnet thickness: 2mm - diameter: 8mm|8
+[Magnet thickness: 2mm - diameter: 8mm](http://www.ebay.com/itm/221766928745?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)|8
 Metal bar diameter: 6mm - length: 32mm|4
 Wood thickness: 4mm|70x40cm
 Plexiglas thickness: 2mm|
