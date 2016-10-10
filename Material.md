@@ -34,7 +34,7 @@ Description | Qty
 Cable section 1mm2|50cm
 [Resettable fuse 30V 3A](http://www.ebay.com/itm/10-PCS-30V-3A-3-0A-PolySwitch-Resettable-Fuse-30-300-/121367170222?hash=item1c420c0cae)|1
 [PCB](https://github.com/fablabs-ch/wordclock/wiki/Schematics-and-PCB)|1
-[Real time clock DS3231](http://www.ebay.com/itm/2PCS-DS3231-AT24C32-IIC-precision-Real-time-clock-module-memory-module-Arduino-/310727159819?hash=item4858c8300b)|1
+[Real time clock DS3231](http://www.ebay.com/itm/131166685080)|1
 [Rotary encoder with push button](http://www.ebay.com/itm/191673909851?_trksid=p2057872.m2749.l2649&ssPageName=STRK%3AMEBIDX%3AIT)|1
 [Resistor 510 ohm 2W](https://www.aliexpress.com/item/20pcs-2W-Metal-Film-Resistor-510-ohm-510R-1-RoHS-Lead-Free-In-Stock/32710823513.html?spm=2114.01010208.3.22.3E8Pie&ws_ab_test=searchweb0_0,searchweb201602_2_10056_10065_10055_10068_10054_10069_10059_10073_10017_10070_10060_10061_10052_10062_10053_10050_10051,searchweb201603_7&btsid=328ad477-ecae-47d3-b8a0-6c4e05ffcab9)|1 
 
