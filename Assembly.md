@@ -1,7 +1,7 @@
 # Preparing lasercut
 ## Colors
 |Color|Type|RGB
-|-----|----|----
+|-----|:----:|:----:
 Red|Cut|255 0 0 
 Dark blue|Cut|0 0 255
 Light blue|Engrave|0 255 255
