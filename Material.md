@@ -22,6 +22,7 @@ Acrylic paint|125ml
 
 
 # Electronic components
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components.jpg)
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/components_2.jpg)
 
 Description | Qty 
