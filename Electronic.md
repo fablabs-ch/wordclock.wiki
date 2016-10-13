@@ -1,7 +1,7 @@
 #LED Wiring
 Put two rigid 1.5mm2 wires on the left and right side and connect Dout and Din as below:
 It's the most tricky part. Make solder bridge between the rigid wire and the strip pattern. 
-   
+![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/led_wordc.bmp)   
 #PCB Description
 The PCB has been designed to easily connect the various components that make the word clock displays the time in words.
 
