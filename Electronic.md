@@ -1,5 +1,9 @@
+#LED Wiring
+Put two rigid 1.5mm2 wires on the left and right side and connect Dout and Din as below:
+It's the most tricky part. Make solder bridge between the rigid wire and the strip pattern. 
+   
 #PCB Description
-The PCB has been designed to easily connect the various components that make the word clock displays the time in words. :-)
+The PCB has been designed to easily connect the various components that make the word clock displays the time in words.
 
 To make it more "flexible", it is possible to add other components, check the **Upgrade** section to see other functionnalities.
 
