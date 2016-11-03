@@ -19,3 +19,4 @@
 
 # Estimated time
  * soldering board: 40min
+ * soldering leds: 1h30min
