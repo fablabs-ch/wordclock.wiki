@@ -41,6 +41,10 @@ Battery CR2032|1
 [Resistor 510 ohm 1/4W](https://www.aliexpress.com/item/20pcs-2W-Metal-Film-Resistor-510-ohm-510R-1-RoHS-Lead-Free-In-Stock/32710823513.html?spm=2114.01010208.3.22.3E8Pie&ws_ab_test=searchweb0_0,searchweb201602_2_10056_10065_10055_10068_10054_10069_10059_10073_10017_10070_10060_10061_10052_10062_10053_10050_10051,searchweb201603_7&btsid=328ad477-ecae-47d3-b8a0-6c4e05ffcab9)|1 
 [PCB Connector 2 poles (optionnal)](http://www.ebay.com/itm/131542085426)|2
 [PCB Connector 3 poles (optionnal)](http://www.ebay.com/itm/401024071578)|1
+Pinheader female 15 poles |2
+Pinheader female 6 poles |1
+Rigid wire 1.5mm2 length 20cm |2
+
 
 ## Optional
 ### Auto brightness
