@@ -56,8 +56,8 @@ _The two capacitors provide a stable wireless connection._
 
 -
 
-In normal operation, the **RX/TX** pins must be bridged. 
-To program the ESP, remove the two jumpers and put a jumper on **SET**. Your Arduino as to be set on programmer mode.
+**RX/TX** pins must be bridged. 
+To program the ESP, put a jumper on **SET**. Your Arduino as to be set on programmer mode.
 
 
 Otherwise, mount the ESP on female pin header and make a solder bridge on RX and TX. Then you have to programm your ESP separately. 
