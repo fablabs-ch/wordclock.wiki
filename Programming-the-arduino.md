@@ -24,7 +24,10 @@ You can either clone the github repository if you're familiar with git or you ca
 # Layout (language)
 ## Changing the layout
 
-By default the layout is in french. But maybe you're using a different language or you have made a custom layout. The layout files that we provide are in the folder *software/wordclock/layouts*. If you want to change the language to english for example just copy the files *layout.h* and *layout.cpp* in the folder *software/wordclock*. You have to override the files. 
+By default the layout is in french. But maybe you're using a different language or you have made a custom layout. The layout files that we provide are in the folder *software/wordclock/layouts*. If you want to change the language to english for example just uncomment your language in constant.h as below:
+>//#define LAYOUT_DE <br>
+>//#define LAYOUT_FR <br>
+>#define LAYOUT_EN 
 
 ## Customize the layout
 
