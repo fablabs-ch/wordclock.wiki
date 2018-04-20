@@ -1,9 +1,9 @@
-#LED Wiring
+## LED Wiring
 Put two rigid 1.5mm2 wires on the left and right side and connect Dout and Din as below:
 It's the most tricky part. Make solder bridge between the rigid wire and the strip pattern. 
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/led_wordc.bmp)
    
-#PCB Description
+## PCB Description
 The PCB has been designed to easily connect the various components that make the word clock displays the time in words.
 
 To make it more "flexible", it is possible to add other components, check the **Upgrade** section to see other functionnalities.
@@ -22,7 +22,7 @@ The only mandatory components to display beautiful words on your clock are:
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/default_pcb.jpg)
 
 
-# Upgrade
+## Upgrade
 As mentioned above, this PCB is flexible. Several options are available to improve the behavior of your Wordclock. 
 
 ## Auto Brightness
