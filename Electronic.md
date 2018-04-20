@@ -4,6 +4,7 @@ It's the most tricky part. Make solder bridge between the rigid wire and the str
 ![](https://github.com/fablabs-ch/wordclock/blob/master/hardware/electronic/pics/led_wordc.bmp)
 
 You can find a smart alternative for wiring here:
+
 [hardware/box/Alternative Frame & pcb ledtstrip/pcb_ledstrip/](https://github.com/fablabs-ch/wordclock/tree/master/hardware/box/Alternative%20Frame%20%26%20pcb%20ledtstrip/pcb_ledstrip) 
 ## PCB Description
 The PCB has been designed to easily connect the various components that make the word clock displays the time in words.
